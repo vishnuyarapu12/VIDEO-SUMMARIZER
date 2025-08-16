@@ -13,7 +13,7 @@ CORS(app)
 
 # Setup Groq Agent
 model = Groq(
-    id="meta-llama/llama-4-scout-17b-16e-instruct",
+    id="groq id",
     api_key=os.getenv("GROQ_API_KEY")
 )
 
